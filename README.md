@@ -14,7 +14,8 @@ Upload a traffic video, and the app will:
 
 <div align="center">
   
-![Demo 1](1.png) ![Demo 2](2.png)
+![Demo 1](1.png)
+ ![Demo 2](2.png)
 
 </div>
 
