@@ -13,9 +13,9 @@ Upload a traffic video, and the app will:
 ## Demo
 
 <!-- Add a screenshot or GIF here once available -->
-![Demo](Screenshot 2026-07-16 141837.png)
+![Demo](1.png)
 
-![Demo](Screenshot 2026-07-16 141914.png)
+![Demo](2.png)
 
 
 ## Architecture
