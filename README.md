@@ -12,11 +12,10 @@ Upload a traffic video, and the app will:
 
 ## Demo
 
-<!-- Add a screenshot or GIF here once available -->
-![Demo](1.png)
-
-![Demo](2.png)
-
+<p align="center">
+  <img src="1.png" alt="Demo screenshot 1" width="45%" />
+  <img src="2.png" alt="Demo screenshot 2" width="45%" />
+</p>
 
 ## Architecture
 
